@@ -6,15 +6,18 @@
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fragments - Le jeu</title>
-  <script type="module" crossorigin src="./assets/main-BSfDgovh.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-Bqbn86yr.css">
+  <script type="module" crossorigin src="./assets/main-Cj7reFhJ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-C5LL6MDR.css">
 </head>
 
 <body>
   <header>
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
-        <div class="dropdown">
+        <a href="./index.html" class="btn btn-ghost h-auto hidden lg:flex">
+          <img src="./assets/Fragments_logo-CiRoAAYf.png" alt="Fragments" class="h-14 w-auto">
+        </a>
+        <div class="dropdown lg:hidden">
           <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
             <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
               stroke="currentColor">
@@ -29,9 +32,14 @@
         </div>
       </div>
       <div class="navbar-center">
-        <a href="./index.html" class="btn btn-ghost h-auto">
+        <a href="./index.html" class="btn btn-ghost h-auto lg:hidden">
           <img src="./assets/Fragments_logo-CiRoAAYf.png" alt="Fragments" class="h-20 w-auto">
         </a>
+        <ul class="menu menu-horizontal gap-1 hidden lg:flex">
+          <li><a href="./index.html">Accueil</a></li>
+          <li><a href="./jeu.html" class="menu-active">Le jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
       </div>
       <div class="navbar-end gap-3">
         <input type="checkbox" value="autumn" class="toggle toggle-lg theme-controller" />
@@ -43,14 +51,51 @@
       </div>
     </div>
   </header>
-  <main></main>
+  <main class="p-6 max-w-3xl mx-auto">
+    <h1 class="font-titre text-3xl mb-4">Le jeu</h1>
+    <p class="mb-6"><b>Fragments</b> est un jeu d'horreur à la première personne. Explore des zones sombres, ramasse des
+      indices, résous des énigmes et échappe-toi avant la fin du chrono. Attention : une mauvaise décision peut être
+      fatale.</p>
+
+    <h2 class="font-titre text-2xl mb-4">Contrôles</h2>
+    <ul class="flex flex-col gap-3">
+      <li><kbd class="kbd">W</kbd> <kbd class="kbd">A</kbd> <kbd class="kbd">S</kbd> <kbd class="kbd">D</kbd> Se
+        déplacer</li>
+      <li><kbd class="kbd">Souris</kbd> Regarder autour</li>
+      <li><kbd class="kbd">Shift</kbd> Courir</li>
+      <li><kbd class="kbd">Espace</kbd> Sauter</li>
+      <li><kbd class="kbd">E</kbd> Interagir</li>
+      <li><kbd class="kbd">F</kbd> Lampe torche</li>
+      <li><kbd class="kbd">O</kbd> Objectifs</li>
+      <li><kbd class="kbd">Entrée</kbd> Valider une réponse</li>
+      <li><kbd class="kbd">Échap</kbd> Pause</li>
+    </ul>
+    <h2 class="font-titre text-2xl mt-10 mb-4">Parcours du joueur</h2>
+    <div id="galerie" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <a href="./captures/capture_hero.webp" data-pswp-width="1920" data-pswp-height="1080">
+        <img src="./captures/capture_mini_hero.webp" alt="" loading="lazy"
+          class="rounded-box">
+      </a>
+      <a href="./captures/capture1_lvl2_esprit.webp" data-pswp-width="1920" data-pswp-height="1080">
+        <img src="./captures/capture_mini_lvl2_esprit.webp" alt="" loading="lazy"
+          class="rounded-box">
+      </a>
+      <a href="./captures/capture2_lvl2_indice.webp" data-pswp-width="1920" data-pswp-height="1080">
+        <img src="./captures/capture_mini_lvl2_indice.webp" alt="" loading="lazy"
+          class="rounded-box">
+      </a>
+      <a href="./captures/capture3_lvl3.webp" data-pswp-width="1920" data-pswp-height="1080">
+        <img src="./captures/capture_mini_lvl3.webp" alt="" loading="lazy" class="rounded-box">
+      </a>
+    </div>
+  </main>
   <footer class="footer footer-center bg-base-200 text-base-content p-4">
     <p>
       Projet étudiant réalisé par Cyrine Ghiat.<br>
       Techniques d'intégration multimédia, Collège Montmorency.<br>
       Non affilié aux titulaires des droits.
     </p>
-  </footer>
+  </footer>
 </body>
 
 </html>

@@ -6,15 +6,18 @@
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fragments - Accueil</title>
-  <script type="module" crossorigin src="./assets/main-BSfDgovh.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-Bqbn86yr.css">
+  <script type="module" crossorigin src="./assets/main-Cj7reFhJ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-C5LL6MDR.css">
 </head>
 
 <body>
   <header>
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
-        <div class="dropdown">
+        <a href="./index.html" class="btn btn-ghost h-auto hidden lg:flex">
+          <img src="./assets/Fragments_logo-CiRoAAYf.png" alt="Fragments" class="h-14 w-auto">
+        </a>
+        <div class="dropdown lg:hidden">
           <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
             <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
               stroke="currentColor">
@@ -29,9 +32,14 @@
         </div>
       </div>
       <div class="navbar-center">
-        <a href="./index.html" class="btn btn-ghost h-auto">
+        <a href="./index.html" class="btn btn-ghost h-auto lg:hidden">
           <img src="./assets/Fragments_logo-CiRoAAYf.png" alt="Fragments" class="h-20 w-auto">
         </a>
+        <ul class="menu menu-horizontal gap-1 hidden lg:flex">
+          <li><a href="./index.html" class="menu-active">Accueil</a></li>
+          <li><a href="./jeu.html">Le jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
       </div>
       <div class="navbar-end gap-3">
         <input type="checkbox" value="autumn" class="toggle toggle-lg theme-controller" />
@@ -43,7 +51,36 @@
       </div>
     </div>
   </header>
-  <main></main>
+  <main>
+    <div class="hero min-h-screen" style="background-image: url(./assets/hero-7_YI8Fhj.webp);">
+      <div class="hero-overlay"></div>
+      <div class="hero-content text-neutral-content text-center">
+        <div class="max-w-2xl">
+          <h1 class="mb-5"><img src="./assets/Fragments_logo-CiRoAAYf.png" alt="Fragments" class="w-full"></h1>
+          <p class="mb-5">
+            Une âme perdue. Trois niveaux. Une seule sortie. Ta lampe torche est ta seule lumière. Chaque mauvaise
+            décision peut être la dernière. Explore des zones sombres, résous des énigmes et échappe-toi avant la fin du
+            chrono.
+          </p>
+          <a href="https://cyrine44.itch.io/fragments" target="_blank" rel="noopener" class="btn btn-primary">Découvrir
+            le jeu</a>
+        </div>
+      </div>
+    </div>
+    <div class="card bg-base-100 w-96 shadow-sm mx-auto my-10">
+      <div class="card-body">
+        <h2 class="card-title font-titre">Lancement</h2>
+        <p>Date de sortie : 9 décembre 2026</p>
+        <p>Plateformes : PC</p>
+      </div>
+    </div>
+    <div id="widget" class="flex justify-center mb-10">
+      <iframe frameborder="0"
+        src="https://itch.io/embed/5511058?linkback=true&amp;bg_color=2d0000&amp;fg_color=ff7b7b&amp;link_color=97000c&amp;border_color=320007"
+        width="552" height="167"><a href="https://cyrine44.itch.io/fragments">Fragments by Cyrine44</a>
+      </iframe>
+    </div>
+  </main>
   <footer class="footer footer-center bg-base-200 text-base-content p-4">
     <p>
       Projet étudiant réalisé par Cyrine Ghiat.<br>
